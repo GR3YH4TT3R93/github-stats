@@ -134,16 +134,16 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #f34b7d; 
-  width: 45.682%;
+  width: 45.668%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
-  width: 35.878%;
+  width: 35.867%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 8.798%;
+  width: 8.818%;
 " class="progress-item"></span><span style="
   background-color: #000080; 
-  width: 6.011%;
+  width: 6.017%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
   width: 1.068%;
@@ -275,7 +275,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C++</span>
-  <span class="percent">45.68%</span>
+  <span class="percent">45.67%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -291,7 +291,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C</span>
-  <span class="percent">35.88%</span>
+  <span class="percent">35.87%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -307,7 +307,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Shell</span>
-  <span class="percent">8.80%</span>
+  <span class="percent">8.82%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -323,7 +323,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Lua</span>
-  <span class="percent">6.01%</span>
+  <span class="percent">6.02%</span>
 </li>
 <li style="animation-delay: 750ms;">
   <svg 
